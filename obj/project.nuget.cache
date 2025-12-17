@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "FyKP+3Y2FHw=",
+  "success": true,
+  "projectFilePath": "K:\\Kamruzzaman\\.Net Programming\\Pharmacy\\Pharmacy.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\JCPSC (Teachers)\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}
